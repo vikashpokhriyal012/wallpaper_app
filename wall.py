@@ -7,7 +7,7 @@ def rotate_img():
     img_label.config(image=img_array[counter%len(img_array)])
     counter+=1
 
-counter =1
+counter=1
 root=Tk()
 root.title('wallpaper viewer')
 root.geometry('250x400')
